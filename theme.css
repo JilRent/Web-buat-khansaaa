@@ -1,0 +1,24 @@
+/* Tema putih-biru: tambahkan link theme.css setelah style.css di index.html */
+body { background:#f7fbff; color:#18345b; }
+.stars {
+  background:
+    radial-gradient(#8db9ed 1px,transparent 1.5px),
+    radial-gradient(#c2dcfa 1px,transparent 1.5px),
+    radial-gradient(ellipse at 18% 22%,#dcecff 0%,transparent 36%),
+    radial-gradient(ellipse at 82% 75%,#d5e9ff 0%,transparent 38%),
+    linear-gradient(145deg,#fff,#eaf4ff);
+  background-size:74px 74px,113px 113px,100% 100%,100% 100%,100% 100%;
+  background-position:0 0,31px 39px,0 0,0 0,0 0;
+  animation:blueGlow 5s ease-in-out infinite alternate;
+}
+@keyframes blueGlow { to { filter:brightness(1.04); } }
+.eyebrow { color:#52739c; }
+h1,h2 { color:#3977b8; text-shadow:0 2px 14px #9bc8f566; }
+.sub,.wish-text { color:#526987; }
+.year { color:#4d8dcc; text-shadow:0 2px #d4e8ff,0 0 25px #82b8ee88; }
+.tiny,.sparkle,.love { color:#4c86c0; }
+.tap,.photo-tip { color:#59718e; }
+.next-btn { color:#28649f; background:#ffffffdd; box-shadow:0 5px 22px #8eb7df55; }
+.next-btn:hover { background:#e4f1ff; box-shadow:0 0 22px #82b8ee66; }
+.replay { border-color:#8eb9e6; color:#28649f; }
+.paper { background:radial-gradient(ellipse at center,#fffdf7,#f0e3c8); }

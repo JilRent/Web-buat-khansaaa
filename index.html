@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d2b">
+  <title>For You — Happy New Year 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="balloons" aria-hidden="true"><span>🎈</span><span>🎈</span><span>🎈</span><span>🎈</span></div>
+
+  <main>
+    <!-- PAGE 1: ENVELOPE -->
+    <section class="screen active envelope-screen" id="page-envelope">
+      <p class="eyebrow">AKU ADA KEJUTAN DIKIT BUATT KAMU WHEHHE</p>
+      <h1>Kejutan special<br>Buat khansaaa...</h1>
+      <p class="sub">Aku gawein ini sama asisten ku cuman buat kamu ♡</p>
+      <button class="envelope" id="envelopeBtn" aria-label="Buka surat">
+        <span class="letter-preview">For my favorite person ♡</span>
+        <span class="env-back"></span><span class="env-left"></span>
+        <span class="env-right"></span><span class="env-bottom"></span>
+        <span class="env-flap"></span><span class="seal">♥</span>
+      </button>
+      <p class="tap" id="hint">Pencet buat lanjut bebeee</p>
+    </section>
+
+    <!-- PAGE 2: HAPPY NEW YEAR -->
+    <section class="screen hero-screen" id="page-home">
+      <p class="eyebrow">✦ A NEW CHAPTER BEGINS ✦</p>
+      <h2>Happy New Year Bebeee</h2>
+      <div class="year">2027</div>
+      <p class="sub">A new year, a new chapter, and still you. ♡</p>
+      <div class="sparkle">✧　✦　🎆　✦　✧</div>
+      <button class="next-btn" data-next="page-letter">Pencet buat kata kata </span></button>
+    </section>
+
+    <!-- PAGE 3: LETTER -->
+    <section class="screen letter-screen" id="page-letter">
+      <h2>Dear my love...</h2>
+      <article class="paper">
+        <p class="greeting">Happy New Year, bebeeeee! ♡</p>
+        <p>Thank you for being part of my life and making my days brighter. Ajil seneng bangett bisaa kenal khansaaa, Seneng bangett bisaa bagii ceritaa samaa sasaaa walauupunn dikitt.</p>
+        <p>Akuu harapp di tahunn 2027 semua keinginan kecil atauu besarr yangg kamuu mauu bisa terwujud di tahun ini, Semoga juga di tahun 2027 kamu selalu di kelilingin dengan kebahagiaan, di kala kamu lagi sedihh ingatt yaa di samping kamuu ituu ada akuu jadii kalauu kamu lagi sedihh kamuu bolehh ceritaa kee akuu semuaa yang kamu rasa kamu ga kuat untuk nahan nya sendirii, whehhehehehe apaan bgt sok iyyee.</p>
+        <p>AYOOOO kitaaa buatt tahunn ini dengann hapii dann semogaaa kitaaa semakinn cintahh whehehe, kalauu kamuu mauu ceritaa ceritaa kee akuu yaa!!!</p>
+        <p class="signature">I lopp uuuu beebee! ♡</p>
+      </article>
+      <button class="next-btn" data-next="page-memories">Lanjutttt </span></button>
+    </section>
+
+    <!-- PAGE 4: MEMORIES -->
+    <section class="screen memories-screen" id="page-memories">
+      <p class="eyebrow">✦ PAPPP TAHUNN 2026 DARI KHANSAA ✦</p>
+      <h2>KHANSAA</h2>
+      <div class="photo-grid">
+        <figure><img src="images/foto1.jpg" alt="Foto kenangan 1"><figcaption>YANG INII LUCUUUU ♡</figcaption></figure>
+        <figure><img src="images/foto2.jpg" alt="Foto kenangan 2"><figcaption>YANGG INIII KEYEENN </figcaption></figure>
+        <figure><img src="images/foto3.jpg" alt="Foto kenangan 3"><figcaption>YANGGG INIII GEMUYYY </figcaption></figure>
+      </div>
+      <button class="next-btn" data-next="page-wish">Satu lagii </span></button>
+    </section>
+
+    <!-- PAGE 5: FINAL WISH -->
+    <section class="screen wish-screen" id="page-wish">
+      <div class="bouquet">💐</div>
+      <p class="eyebrow">✦ MY WISH FOR YOU ✦</p>
+      <h2>Cheers to us!</h2>
+      <p class="wish-text">May this year be gentle with you, full of reasons to smile, and filled with dreams coming true. Thank you for being my favorite person. Here's to more days, more laughs, and more memories together.</p>
+      <div class="love">I love you, baby!</div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
